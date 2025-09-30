@@ -1,0 +1,10 @@
+{
+  "name": "fitlife-starter",
+  "private": true,
+  "scripts": {
+    "install:web": "npm --prefix apps/web install",
+    "dev": "npm --prefix apps/web run dev",
+    "build": "npm --prefix apps/web run build",
+    "preview": "npm --prefix apps/web run preview"
+  }
+}
